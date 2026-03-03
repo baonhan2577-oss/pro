@@ -12,7 +12,15 @@
 		<script type="text/javascript" src="./renxi/jscex-async-powerpack.min.js"></script>
 		<script type="text/javascript" src="./renxi/functions.js" charset="utf-8"></script>
         <script type="text/javascript" src="./renxi/love.js" charset="utf-8"></script>
-
+		<script>
+		var player = document.getElementById("player");
+		
+		player.addEventListener("play", function () {
+		    if (!document.fullscreenElement) {
+		        document.documentElement.requestFullscreen();
+		    }
+		});
+		</script>
 </head>
     <body>
  
@@ -210,6 +218,7 @@
 
 </body>
 </html>
+
 
 
 
